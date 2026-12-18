@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
-	github.com/coder/websocket v1.8.16
+	github.com/coder/websocket v1.8.17
 	github.com/spf13/cobra v1.10.2
 )
 
